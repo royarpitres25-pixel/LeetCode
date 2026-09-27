@@ -82,3 +82,14 @@ length = int(input("length of an array : "))
 
 for i  in range(0, length, 1):
     print("Array at i = ", i)
+
+
+my_name = [1,2,4]
+my_tupple = (my_name,) #tupple is containing a lsit so we can update. 
+#"," -> if not use then it will try to convert list to tupple
+
+print(my_tupple) 
+
+my_name.append(10)
+print(my_name)
+print(my_tupple)
