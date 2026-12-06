@@ -1,0 +1,24 @@
+{
+  "source": "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/LevelDetailView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Take the quiz",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 25
+        }
+      },
+      {
+        "comment": "",
+        "key": "Next",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 38
+        }
+      }
+    ]
+  },
+  "version": 1
+}

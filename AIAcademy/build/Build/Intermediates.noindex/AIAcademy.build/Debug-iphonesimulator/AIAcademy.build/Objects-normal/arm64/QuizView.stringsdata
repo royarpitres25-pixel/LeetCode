@@ -1,0 +1,56 @@
+{
+  "source": "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/QuizView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Quiz",
+        "location": {
+          "startingColumn": 26,
+          "startingLine": 24
+        }
+      },
+      {
+        "comment": "",
+        "key": "Question %lld of %lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 31
+        }
+      },
+      {
+        "comment": "",
+        "key": "See results",
+        "location": {
+          "startingColumn": 73,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "Next question",
+        "location": {
+          "startingColumn": 89,
+          "startingLine": 54
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld / %lld",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 124
+        }
+      },
+      {
+        "comment": "",
+        "key": "Back to level",
+        "location": {
+          "startingColumn": 22,
+          "startingLine": 135
+        }
+      }
+    ]
+  },
+  "version": 1
+}

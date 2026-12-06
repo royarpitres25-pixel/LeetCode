@@ -1,0 +1,24 @@
+{
+  "source": "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/RootTabView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Learn",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 7
+        }
+      },
+      {
+        "comment": "",
+        "key": "Glossary",
+        "location": {
+          "startingColumn": 34,
+          "startingLine": 9
+        }
+      }
+    ]
+  },
+  "version": 1
+}

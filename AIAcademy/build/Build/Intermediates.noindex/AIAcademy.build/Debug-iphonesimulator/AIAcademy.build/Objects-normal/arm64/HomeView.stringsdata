@@ -1,0 +1,40 @@
+{
+  "source": "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/HomeView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Levels",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 36
+        }
+      },
+      {
+        "comment": "",
+        "key": "AI Academy",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 12
+        }
+      },
+      {
+        "comment": "",
+        "key": "Learn how AI actually works, one level at a time — from the basics to building your own AI-powered app.",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 14
+        }
+      },
+      {
+        "comment": "",
+        "key": "%lld/%lld",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 73
+        }
+      }
+    ]
+  },
+  "version": 1
+}

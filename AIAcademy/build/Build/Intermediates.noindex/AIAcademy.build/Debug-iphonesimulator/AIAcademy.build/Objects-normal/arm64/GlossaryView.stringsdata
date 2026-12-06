@@ -1,0 +1,24 @@
+{
+  "source": "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/GlossaryView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Glossary",
+        "location": {
+          "startingColumn": 30,
+          "startingLine": 26
+        }
+      },
+      {
+        "comment": "",
+        "key": "Search AI terms",
+        "location": {
+          "startingColumn": 47,
+          "startingLine": 27
+        }
+      }
+    ]
+  },
+  "version": 1
+}

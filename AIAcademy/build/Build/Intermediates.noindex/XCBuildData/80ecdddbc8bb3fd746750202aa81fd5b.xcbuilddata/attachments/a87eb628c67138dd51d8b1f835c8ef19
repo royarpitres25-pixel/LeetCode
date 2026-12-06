@@ -1,0 +1,119 @@
+{
+  "" : {
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademy-primary.dia",
+    "emit-module-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademy-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademy-primary-emit-module.dia",
+    "pch" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademy-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademy-primary.swiftdeps"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/AIAcademyApp.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/AIAcademyApp~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Models/Curriculum.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Curriculum~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Models/Level.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/Level~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Models/ProgressStore.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/ProgressStore~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/FactCardView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/FactCardView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/GlossaryView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GlossaryView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/HomeView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/HomeView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/LevelDetailView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/LevelDetailView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/QuizView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/QuizView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/AIAcademy/Views/RootTabView.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/RootTabView~partial.swiftmodule"
+  },
+  "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/arpitroy/VSCode/.claude/worktrees/ai-iphone-app-ideas-ad536c/AIAcademy/build/Build/Intermediates.noindex/AIAcademy.build/Debug-iphonesimulator/AIAcademy.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  }
+}
